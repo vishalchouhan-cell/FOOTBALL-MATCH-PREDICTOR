@@ -1,0 +1,4 @@
+Model,Optimization Paradigm,Train Acc,Val Acc,Test Acc,Macro F1,Draw F1,Log-Loss
+AdaBoost (SAMME),Exponential Loss Minimization,0.5959,0.5467,0.4347,0.3389,0.036,1.0859
+Gradient Boosting (GBM),1st-Order Functional Gradient (Residuals),0.7246,0.536,0.4453,0.3522,0.0444,1.1002
+XGBoost,2nd-Order Taylor (Gradient + Hessian),0.6513,0.56,0.4653,0.3629,0.0388,1.0725

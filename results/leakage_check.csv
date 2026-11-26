@@ -1,0 +1,11 @@
+feature_group,matches_checked,leaking_matches,leaking_before_2023-07-01,verdict
+form features (16),30,0,0,PASS
+Elo ratings,30,0,0,PASS
+Dixon-Coles model,30,0,0,PASS
+bookmaker probabilities,30,0,0,PASS
+rolling style metrics (16),30,0,0,PASS
+tactical PCA (static profiles),30,12,12,KNOWN LEAK
+canary: own goal difference,30,30,12,CAUGHT
+team news timing (published and edited before kickoff),2126,0,0,PASS
+Absence Impact Score (team news + FPL),30,0,0,PASS
+canary: AIS window includes match day,30,29,0,CAUGHT

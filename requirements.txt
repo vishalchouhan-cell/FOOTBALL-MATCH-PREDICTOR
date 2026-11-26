@@ -1,0 +1,23 @@
+# Direct dependencies of the project (tested with Python 3.13).
+# Install with: pip install -r requirements.txt
+
+# Data and machine learning
+numpy==2.5.4
+pandas==3.1.1
+scikit-learn==1.9.1
+scipy==1.18.1
+xgboost==3.4.1
+torch==2.15.0         # only for the course benchmarks (1D-CNN, autoencoder, Bi-LSTM)
+matplotlib==3.11.2
+joblib==1.6.0
+PyYAML==6.0.3
+requests>=2.31        # Guardian API, FPL and football-data downloads, Ollama
+
+# Web API
+fastapi==0.162.4
+uvicorn==0.54.0
+pydantic==2.14.3
+
+# Optional, for notebooks/data_exploration.ipynb:
+# jupyter
+truststore>=0.9      # optional: Python checks HTTPS certificates with Windows' own store (football-data.co.uk)

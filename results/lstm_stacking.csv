@@ -1,0 +1,4 @@
+Model Architecture,Paradigm,Input Representation,Train Acc,Val Acc,Test Acc,Macro F1,Draw F1,Log-Loss,RPS,Notes
+Bi-LSTM + Temporal Attention,Gated Recurrence & Attention Saliency (Notes p. 10–12),Sequential Signal Tensors (10 matches x 8 channels),0.5395,0.5787,0.464,0.353,0.01,1.0591,0.2226,checkpoint with the lowest validation loss
+Multi-Paradigm Stacking Meta-Ensemble,Meta-Learning Blend (XGBoost + 1D-CNN + Bi-LSTM),Level-1 Probability Distribution Vector (9D),0.5611,0.568,0.4667,0.3444,0.0,1.0549,0.2218,meta-model fitted on the validation season; Val Acc is 5-fold out-of-fold
+Simple Soft-Voting Average Ensemble,Uniform Bayesian Probability Averaging,Mean(P_XGB + P_CNN + P_LSTM),0.5921,0.5813,0.4667,0.3557,0.0103,1.0488,0.2198,nothing fitted: equal-weight average of the three models

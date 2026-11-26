@@ -1,0 +1,9 @@
+extractor,model,prompt,text,blocks,true_names,precision,recall,f1,f1_name_only,precision_name_only,recall_name_only,seconds_per_block,names_dropped_by_guard
+Rule-based parser,,,original,60,313,1.0,1.0,1.0,1.0,1.0,1.0,,0
+Rule-based parser,,,free,60,313,1.0,0.0,0.0,0.0,1.0,0.0,,0
+LLM,qwen2.5:3b,template,original,60,313,0.997,0.971,0.984,0.984,0.997,0.971,4.65,1
+LLM,qwen2.5:3b,template,free,60,313,0.46,0.527,0.491,0.836,0.79,0.888,4.61,1
+LLM,qwen2.5:3b,general,original,60,313,0.748,0.955,0.839,0.906,0.841,0.981,4.07,18
+LLM,qwen2.5:3b,general,free,60,313,0.493,0.642,0.558,0.795,0.705,0.911,4.3,4
+LLM,qwen2.5:7b,template,original,60,313,0.997,0.994,0.995,0.995,0.997,0.994,15.56,1
+LLM,qwen2.5:7b,general,free,60,313,0.891,0.866,0.878,0.984,1.0,0.968,13.48,2

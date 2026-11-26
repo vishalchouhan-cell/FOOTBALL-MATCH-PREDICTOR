@@ -1,0 +1,6 @@
+group,mean_abs_logodds,mean_abs_logodds_big_gap,share_pct
+Elo ratings,0.412,0.414,44.0592
+Dixon-Coles model,0.2429,0.2674,25.9735
+Home team form,0.117,0.1166,12.5149
+Away team form,0.1276,0.1274,13.6433
+Team news (absences),0.0356,0.0938,3.8092

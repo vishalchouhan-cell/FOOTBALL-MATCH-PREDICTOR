@@ -1,0 +1,7 @@
+Model,Hyperparameters,Train Acc,Val Acc,Test Acc,Macro F1,Draw F1,Log-Loss
+Decision Tree (Pruned),"criterion=entropy, max_depth=6",0.5893,0.5147,0.4227,0.3632,0.1168,4.2707
+Support Vector Machine (Linear),"kernel=linear, C=0.1",0.5414,0.584,0.4653,0.3441,0.0,1.0538
+Support Vector Machine (RBF),"kernel=rbf, C=10.0, gamma=0.05",0.9643,0.4933,0.3933,0.3604,0.2102,1.075
+Random Forest (Bagging + OOB),"n_estimators=25, max_depth=6, OOB=0.507",0.6635,0.5733,0.468,0.3601,0.0194,1.0655
+Logistic Regression (Multinomial),C=0.1 (reference: simplest probabilistic classifier),0.547,0.5573,0.468,0.3734,0.0642,1.0602
+Baseline: Class Frequencies,always predicts a home win; probabilities = training-season frequencies,0.4342,0.4587,0.4173,0.1963,0.0,1.0811

@@ -1,0 +1,3 @@
+Model Architecture,Paradigm,Input Representation,Train Acc,Val Acc,Test Acc,Macro F1,Draw F1,Log-Loss
+1D Temporal CNN (Temporal ConvNet),Discrete Convolution (f * g)[n] & Siamese Filter Banks,1D Signal Bank (8 channels x 10 matches),0.5846,0.5547,0.4653,0.3769,0.0804,1.0532
+Denoising Autoencoder (DAE) + Classifier,Unsupervised Denoising (25D -> 4D Bottleneck),4-Dimensional Latent Bottleneck Vector z,0.5263,0.576,0.4733,0.3604,0.0099,1.029

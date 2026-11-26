@@ -1,0 +1,16 @@
+extractor,category,blocks,true_names,precision,recall,f1
+llm,injured,60,205,1.0,0.971,0.985
+llm,doubtful,60,93,1.0,0.978,0.989
+llm,suspended,60,12,1.0,1.0,1.0
+llm,unavailable,60,3,1.0,0.667,0.8
+llm,all,60,313,1.0,0.971,0.985
+llmv1,injured,60,205,0.735,0.678,0.706
+llmv1,doubtful,60,93,0.835,0.71,0.767
+llmv1,suspended,60,12,0.081,0.5,0.14
+llmv1,unavailable,60,3,0.025,0.667,0.049
+llmv1,all,60,313,0.506,0.681,0.58
+rules,injured,60,205,1.0,1.0,1.0
+rules,doubtful,60,93,1.0,1.0,1.0
+rules,suspended,60,12,1.0,1.0,1.0
+rules,unavailable,60,3,1.0,1.0,1.0
+rules,all,60,313,1.0,1.0,1.0

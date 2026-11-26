@@ -1,0 +1,5 @@
+model,rps_without_style,rps_with_style,rps_change,ci_low,ci_high,verdict
+Logistic regression,0.2037,0.2034,-0.0003,-0.0014,0.001,no clear effect
+Random forest,0.2045,0.204,-0.0004,-0.0013,0.0005,no clear effect
+Gradient boosting,0.206,0.2061,0.0001,-0.0014,0.0015,no clear effect
+XGBoost,0.2055,0.2052,-0.0003,-0.0017,0.0011,no clear effect

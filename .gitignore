@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets (API keys) - never commit
+.env
+
+# Run logs (written by the .bat scripts and src/llm_extract.py)
+logs/
+
+# PyTorch weights of the course benchmarks (recreated by run_pipeline.bat)
+models/*.pth
+
+# Guardian article text: kept local, not redistributed (collect_data.bat rebuilds it)
+data/raw/news/
+data/processed/team_news_blocks.csv
+data/labels/free_text_blocks.csv
+
+# Downloaded Fantasy Premier League data (re-downloadable)
+data/raw/fpl/
+
+# Local caches and the prepared upcoming round
+data/live/
+data/processed/match_briefs.jsonl
+data/processed/robustness_llm.jsonl

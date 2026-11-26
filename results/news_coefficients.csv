@@ -1,0 +1,9 @@
+base,variant,logodds_per_unit,ci_low,ci_high
+stats,counts,0.0133,-0.0089,0.0329
+stats,ais_rules,0.047,-0.0242,0.1132
+stats,ais_llm,0.0473,-0.0197,0.1054
+stats,ais_llmv1,0.024,-0.0278,0.074
+market,counts,0.0122,-0.0105,0.039
+market,ais_rules,0.0313,-0.037,0.1035
+market,ais_llm,0.0325,-0.0417,0.1064
+market,ais_llmv1,0.0204,-0.0377,0.0655

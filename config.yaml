@@ -1,0 +1,78 @@
+# Central settings for the Football Match Predictor.
+# All scripts in src/ read these values through src/config.py, so you can change
+# the league, the data folders or the train/val/test dates here without editing code.
+# Paths are relative to the project root.
+
+league:
+  code: E0                    # football-data.co.uk league code (E0 = English Premier League)
+  name: English Premier League
+
+paths:
+  raw_dir: data/raw           # raw season files, named <league code>_<season>.csv (e.g. E0_2024.csv)
+  processed_dir: data/processed
+  models_dir: models          # trained models, scalers, PCA/K-Means artifacts
+  results_dir: results        # benchmark tables (CSV) written by the training scripts
+  assets_dir: assets          # plots used in the report / README
+
+files:
+  clean_matches: data/processed/clean_matches.csv          # output of notebooks/data_exploration.ipynb
+  features_tactical: data/processed/features_tactical.csv  # form + tactical PCA features (feature_engineering_tactical.py)
+
+split:                        # chronological split, never shuffled
+  train_end: "2023-07-01"     # train      : matches before this date
+  val_end: "2024-07-01"       # validation : train_end <= date < val_end ; test : date >= val_end
+
+features:
+  form_window: 5              # last N matches used for rolling form features (also the warm-up length)
+  sequence_length: 10         # last N matches fed to the 1D-CNN and Bi-LSTM
+
+seed: 42                      # PyTorch / NumPy seed (scikit-learn models use random_state=42 directly)
+
+ratings:                      # strength baselines (src/ratings.py)
+                              # values chosen by RPS on season 2021-22 only, which is never a test season
+  elo:
+    k: 20                     # update speed
+    home_advantage: 60        # Elo points added to the home side
+    season_regression: 0.2    # share of each rating pulled back to the league mean at a new season
+  dixon_coles:
+    half_life_days: 240       # older matches count less: weight halves every N days
+    l2_penalty: 0.01          # shrinks team strengths towards average (helps promoted teams)
+    max_goals: 10             # scorelines up to N-N are summed into home/draw/away probabilities
+    min_history_matches: 150  # skip predictions until this many earlier matches exist
+
+evaluation:                   # walk-forward evaluation (src/evaluate_walk_forward.py)
+  min_train_seasons: 2        # first test season needs at least this many earlier seasons
+  bootstrap_samples: 2000     # resamples for 95% confidence intervals
+  market_odds:                # football-data.co.uk column prefixes -> label
+    Avg: market_open          # average odds collected a day or two before kickoff
+    AvgC: market_close        # average closing odds (just before kickoff)
+
+style:                        # dynamic playing-style vectors (src/style_vectors.py)
+  window: 10                  # style is measured over each team's last N matches
+  min_matches: 5              # no style vector until a team has played this many matches
+  n_components: 2             # PCA dimensions of the style map
+  k_range: [2, 6]             # number of style archetypes, chosen by silhouette score in this range
+  drift_teams: 5              # style-drift chart shows the N teams (present every season) whose style moved most
+
+news:                         # pre-match articles (src/collect_news.py); needs GUARDIAN_API_KEY in .env
+  source: guardian            # Guardian Open Platform content API (free developer key, non-commercial use)
+  tag: football/premierleague # only articles the Guardian tags as Premier League
+  raw_dir: data/raw/news      # monthly .jsonl.gz files; kept out of git (article text is the Guardian's)
+  days_before_first_match: 14 # start collecting this many days before the first match in data/raw
+
+players:                      # player minutes/goals per match, to weight absences (src/collect_players.py)
+  source: https://raw.githubusercontent.com/vaastav/Fantasy-Premier-League/master/data
+  seasons: ["2021-22", "2022-23", "2023-24", "2024-25", "2025-26"]  # first one only feeds early-season windows
+  raw_dir: data/raw/fpl
+  window_matches: 10          # importance = share of the team's last N matches' minutes / chances
+  doubtful_weight: 0.5        # a "doubtful" player counts half as much as a confirmed absence
+
+llm:                          # LLM extraction of absences from team news (src/llm_extract.py)
+  provider: ollama            # local model served by Ollama (https://ollama.com), no API key needed
+  url: http://localhost:11434
+  model: qwen2.5:3b           # ~2 GB; download once with:  ollama pull qwen2.5:3b
+  temperature: 0              # deterministic extraction
+  seed: 42
+  max_output_tokens: 400
+  timeout_seconds: 180
+  parallel: 3                 # requests sent at once (keeps a GPU busy); 1 = strictly sequential

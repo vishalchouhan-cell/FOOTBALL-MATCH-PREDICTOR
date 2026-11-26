@@ -1,0 +1,17 @@
+base,variant,absence_gap_starters,n,rps_change,ci_low,ci_high
+stats,ais_rules,< 0.5,324,0.00017,-1e-05,0.00035
+stats,ais_rules,0.5 - 1,238,8e-05,-0.00043,0.00059
+stats,ais_rules,1 - 2,240,-0.0004,-0.00143,0.00056
+stats,ais_rules,2 or more,62,-0.00239,-0.00552,0.00078
+market,ais_rules,< 0.5,324,-4e-05,-0.00013,6e-05
+market,ais_rules,0.5 - 1,238,0.00032,1e-05,0.00061
+market,ais_rules,1 - 2,240,-0.00012,-0.00078,0.00052
+market,ais_rules,2 or more,62,0.00061,-0.00228,0.00344
+stats,ais_llm,< 0.5,324,5e-05,-0.00016,0.00024
+stats,ais_llm,0.5 - 1,253,0.00028,-0.00035,0.0009
+stats,ais_llm,1 - 2,228,-0.00064,-0.00184,0.0006
+stats,ais_llm,2 or more,59,-0.00136,-0.00569,0.00281
+market,ais_llm,< 0.5,324,-5e-05,-0.00019,7e-05
+market,ais_llm,0.5 - 1,253,0.00031,-0.0001,0.00069
+market,ais_llm,1 - 2,228,-0.00028,-0.00117,0.00065
+market,ais_llm,2 or more,59,0.002,-0.00236,0.00603

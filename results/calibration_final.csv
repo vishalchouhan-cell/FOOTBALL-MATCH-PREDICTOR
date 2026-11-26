@@ -1,0 +1,4 @@
+model,n,ece,rps,log_loss,mean_forecast_home,mean_forecast_draw,mean_forecast_away,observed_home,observed_draw,observed_away
+Bookmaker pre-match,864,0.0206,0.1963,0.9644,0.4438,0.2339,0.3223,0.4294,0.2396,0.331
+Statistics model,864,0.0308,0.2016,0.9838,0.4413,0.2253,0.3334,0.4294,0.2396,0.331
+Statistics + team news,864,0.0323,0.2014,0.9834,0.4415,0.2253,0.3332,0.4294,0.2396,0.331

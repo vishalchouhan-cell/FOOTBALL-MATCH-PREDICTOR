@@ -1,0 +1,69 @@
+test_season,predictor,n,rps,log_loss,accuracy
+2022-23,Bookmaker (pre-match),370,0.2008,0.9726,0.5595
+2022-23,Bookmaker (closing),370,0.1992,0.9689,0.5541
+2022-23,Dixon-Coles,370,0.2085,0.996,0.5243
+2022-23,Class frequencies,370,0.2339,1.0655,0.4811
+2022-23,Elo,370,0.2106,1.0053,0.5378
+2022-23,Logistic regression [form],370,0.2189,1.0197,0.4919
+2022-23,Random forest [form],370,0.2188,1.0234,0.5054
+2022-23,Gradient boosting [form],370,0.2185,1.019,0.5027
+2022-23,XGBoost [form],370,0.2185,1.0245,0.5054
+2022-23,Logistic regression [form+ratings],370,0.2099,0.9961,0.527
+2022-23,Random forest [form+ratings],370,0.2079,0.9944,0.5351
+2022-23,Gradient boosting [form+ratings],370,0.2124,1.0043,0.5162
+2022-23,XGBoost [form+ratings],370,0.2122,1.002,0.5189
+2022-23,Logistic regression [form+ratings+style],370,0.2085,0.9929,0.5405
+2022-23,Random forest [form+ratings+style],370,0.2084,0.9955,0.5378
+2022-23,Gradient boosting [form+ratings+style],370,0.2112,1.0017,0.5189
+2022-23,XGBoost [form+ratings+style],370,0.2096,0.9954,0.527
+2023-24,Bookmaker (pre-match),375,0.1851,0.9133,0.5867
+2023-24,Bookmaker (closing),375,0.1821,0.9049,0.5973
+2023-24,Dixon-Coles,375,0.1923,0.9373,0.568
+2023-24,Class frequencies,375,0.2344,1.0554,0.4587
+2023-24,Elo,375,0.1913,0.9329,0.5547
+2023-24,Logistic regression [form],375,0.2056,0.9855,0.5573
+2023-24,Random forest [form],375,0.2097,0.9909,0.536
+2023-24,Gradient boosting [form],375,0.2067,0.9916,0.5467
+2023-24,XGBoost [form],375,0.2063,0.989,0.5413
+2023-24,Logistic regression [form+ratings],375,0.1932,0.944,0.5787
+2023-24,Random forest [form+ratings],375,0.1971,0.954,0.5707
+2023-24,Gradient boosting [form+ratings],375,0.1949,0.9558,0.568
+2023-24,XGBoost [form+ratings],375,0.1939,0.9542,0.568
+2023-24,Logistic regression [form+ratings+style],375,0.1916,0.9406,0.5893
+2023-24,Random forest [form+ratings+style],375,0.1941,0.9448,0.568
+2023-24,Gradient boosting [form+ratings+style],375,0.1948,0.9586,0.5947
+2023-24,XGBoost [form+ratings+style],375,0.1937,0.957,0.584
+2024-25,Bookmaker (pre-match),375,0.1985,0.9709,0.544
+2024-25,Bookmaker (closing),375,0.1973,0.9674,0.5573
+2024-25,Dixon-Coles,375,0.2034,0.9843,0.528
+2024-25,Class frequencies,375,0.2351,1.077,0.4107
+2024-25,Elo,375,0.2005,0.9771,0.5387
+2024-25,Logistic regression [form],375,0.2153,1.024,0.5093
+2024-25,Random forest [form],375,0.2217,1.0468,0.4933
+2024-25,Gradient boosting [form],375,0.2192,1.0378,0.4853
+2024-25,XGBoost [form],375,0.2207,1.0435,0.496
+2024-25,Logistic regression [form+ratings],375,0.2024,0.9846,0.544
+2024-25,Random forest [form+ratings],375,0.2047,0.992,0.5227
+2024-25,Gradient boosting [form+ratings],375,0.2049,0.9965,0.5307
+2024-25,XGBoost [form+ratings],375,0.2052,0.9953,0.536
+2024-25,Logistic regression [form+ratings+style],375,0.2044,0.991,0.5253
+2024-25,Random forest [form+ratings+style],375,0.2052,0.9944,0.52
+2024-25,Gradient boosting [form+ratings+style],375,0.2071,1.0037,0.5253
+2024-25,XGBoost [form+ratings+style],375,0.207,1.0023,0.5227
+2025-26,Bookmaker (pre-match),375,0.2049,1.0132,0.4987
+2025-26,Bookmaker (closing),375,0.204,1.0093,0.4987
+2025-26,Dixon-Coles,375,0.2078,1.0238,0.4693
+2025-26,Class frequencies,375,0.2286,1.086,0.424
+2025-26,Elo,375,0.2146,1.043,0.4853
+2025-26,Logistic regression [form],375,0.2155,1.0506,0.4693
+2025-26,Random forest [form],375,0.2176,1.0545,0.464
+2025-26,Gradient boosting [form],375,0.2185,1.0554,0.464
+2025-26,XGBoost [form],375,0.2177,1.0538,0.4667
+2025-26,Logistic regression [form+ratings],375,0.2094,1.0294,0.4827
+2025-26,Random forest [form+ratings],375,0.2082,1.0248,0.4747
+2025-26,Gradient boosting [form+ratings],375,0.2118,1.0378,0.464
+2025-26,XGBoost [form+ratings],375,0.2107,1.0327,0.4747
+2025-26,Logistic regression [form+ratings+style],375,0.2093,1.0288,0.4853
+2025-26,Random forest [form+ratings+style],375,0.2085,1.0264,0.4853
+2025-26,Gradient boosting [form+ratings+style],375,0.2114,1.0366,0.4693
+2025-26,XGBoost [form+ratings+style],375,0.2104,1.0307,0.472

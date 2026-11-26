@@ -1,0 +1,16 @@
+model,rps,log_loss,brier,accuracy,ece
+1  Class frequencies,0.2334,1.0722,0.6492,0.4294,0.0091
+2  Elo only,0.2015,0.9804,0.5851,0.5301,0.0234
+2b Dixon-Coles,0.2003,0.9781,0.5815,0.5243,0.0245
+3  Statistics: form + ratings,0.2016,0.9838,0.5862,0.5382,0.0308
+4  Statistics + playing style,0.202,0.9854,0.5872,0.5359,0.0303
+5  Statistics + team news (absence counts),0.2014,0.9835,0.5859,0.5394,0.0298
+"5  Statistics + team news (AIS, rule extraction)",0.2014,0.9833,0.5859,0.5359,0.0325
+"5  Statistics + team news (AIS, LLM extraction)",0.2014,0.9834,0.586,0.5359,0.0323
+5  Statistics + team news (raw text TF-IDF),0.2025,0.9862,0.5882,0.5336,0.0289
+6  Bookmaker pre-match,0.1963,0.9644,0.573,0.5451,0.0206
+"7  Bookmaker + team news (AIS, rule extraction)",0.1964,0.9646,0.5732,0.544,0.0218
+"7  Bookmaker + team news (AIS, LLM extraction)",0.1964,0.9648,0.5733,0.5417,0.021
+8  Bookmaker + statistics,0.1962,0.9641,0.5728,0.5417,0.0273
+9  Bookmaker + statistics + team news,0.1964,0.9645,0.5732,0.5451,0.0231
+   reference: bookmaker closing odds,0.1942,0.958,0.5681,0.5556,0.0189

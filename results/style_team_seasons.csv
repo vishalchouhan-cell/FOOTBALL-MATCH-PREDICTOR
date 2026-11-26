@@ -1,0 +1,121 @@
+Team,Season,pc1,pc2,matches,archetype,archetype_name
+Arsenal,2020,0.303,-0.766,33,0,more corners won / fewer corners conceded
+Arsenal,2021,0.295,-1.067,38,0,more corners won / fewer corners conceded
+Arsenal,2022,0.431,-0.296,38,0,more corners won / fewer corners conceded
+Arsenal,2023,1.074,-0.034,38,0,more corners won / fewer corners conceded
+Arsenal,2024,0.237,0.991,38,2,more cards / more fouls committed
+Arsenal,2025,0.228,-0.622,38,0,more corners won / fewer corners conceded
+Aston Villa,2020,-0.451,1.4,33,2,more cards / more fouls committed
+Aston Villa,2021,-0.515,0.982,38,2,more cards / more fouls committed
+Aston Villa,2022,-0.873,0.512,38,1,more corners conceded / fewer shots taken
+Aston Villa,2023,0.11,1.774,38,2,more cards / more fouls committed
+Aston Villa,2024,0.128,1.01,38,2,more cards / more fouls committed
+Aston Villa,2025,-0.792,0.155,38,1,more corners conceded / fewer shots taken
+Bournemouth,2022,-1.366,-1.161,33,1,more corners conceded / fewer shots taken
+Bournemouth,2023,1.202,0.84,38,2,more cards / more fouls committed
+Bournemouth,2024,0.917,2.002,38,2,more cards / more fouls committed
+Bournemouth,2025,0.478,1.39,38,2,more cards / more fouls committed
+Brentford,2021,-0.314,-1.001,33,1,more corners conceded / fewer shots taken
+Brentford,2022,-1.66,-1.307,38,1,more corners conceded / fewer shots taken
+Brentford,2023,-1.111,0.182,38,1,more corners conceded / fewer shots taken
+Brentford,2024,-1.979,-1.668,38,1,more corners conceded / fewer shots taken
+Brentford,2025,-0.94,-0.606,38,1,more corners conceded / fewer shots taken
+Brighton,2020,2.428,-0.381,33,0,more corners won / fewer corners conceded
+Brighton,2021,0.543,-0.468,38,0,more corners won / fewer corners conceded
+Brighton,2022,1.414,-0.455,38,0,more corners won / fewer corners conceded
+Brighton,2023,0.49,1.505,38,2,more cards / more fouls committed
+Brighton,2024,0.442,0.782,38,2,more cards / more fouls committed
+Brighton,2025,-0.002,0.815,38,2,more cards / more fouls committed
+Burnley,2020,-1.503,-1.056,33,1,more corners conceded / fewer shots taken
+Burnley,2021,-0.757,-1.415,38,1,more corners conceded / fewer shots taken
+Burnley,2023,0.996,-0.13,38,0,more corners won / fewer corners conceded
+Burnley,2025,0.94,-1.576,38,0,more corners won / fewer corners conceded
+Chelsea,2020,1.134,-0.405,33,0,more corners won / fewer corners conceded
+Chelsea,2021,0.341,0.262,38,0,more corners won / fewer corners conceded
+Chelsea,2022,0.528,0.673,38,2,more cards / more fouls committed
+Chelsea,2023,-0.137,1.735,38,2,more cards / more fouls committed
+Chelsea,2024,0.76,1.833,38,2,more cards / more fouls committed
+Chelsea,2025,0.652,1.473,38,2,more cards / more fouls committed
+Crystal Palace,2020,-1.914,-0.536,33,1,more corners conceded / fewer shots taken
+Crystal Palace,2021,-0.511,0.179,38,1,more corners conceded / fewer shots taken
+Crystal Palace,2022,0.008,1.475,38,2,more cards / more fouls committed
+Crystal Palace,2023,0.55,0.483,38,2,more cards / more fouls committed
+Crystal Palace,2024,-0.185,0.566,38,2,more cards / more fouls committed
+Crystal Palace,2025,-0.455,-0.121,38,1,more corners conceded / fewer shots taken
+Everton,2020,-2.16,-0.349,33,1,more corners conceded / fewer shots taken
+Everton,2021,-0.409,-0.351,38,1,more corners conceded / fewer shots taken
+Everton,2022,-0.805,-0.336,38,1,more corners conceded / fewer shots taken
+Everton,2023,0.491,0.323,38,2,more cards / more fouls committed
+Everton,2024,-0.691,0.176,38,1,more corners conceded / fewer shots taken
+Everton,2025,-1.053,0.119,38,1,more corners conceded / fewer shots taken
+Fulham,2020,0.718,0.563,33,2,more cards / more fouls committed
+Fulham,2022,0.844,0.02,38,0,more corners won / fewer corners conceded
+Fulham,2023,0.739,-0.208,38,0,more corners won / fewer corners conceded
+Fulham,2024,0.9,0.291,38,0,more corners won / fewer corners conceded
+Fulham,2025,0.477,-0.318,38,0,more corners won / fewer corners conceded
+Ipswich,2024,0.177,0.482,33,2,more cards / more fouls committed
+Leeds,2020,-0.212,-0.039,33,0,more corners won / fewer corners conceded
+Leeds,2021,-0.116,1.445,38,2,more cards / more fouls committed
+Leeds,2022,0.979,0.943,38,2,more cards / more fouls committed
+Leeds,2025,2.641,-0.641,38,0,more corners won / fewer corners conceded
+Leicester,2020,-0.475,0.105,33,1,more corners conceded / fewer shots taken
+Leicester,2021,-1.233,-0.942,38,1,more corners conceded / fewer shots taken
+Leicester,2022,-1.517,-0.724,38,1,more corners conceded / fewer shots taken
+Leicester,2024,0.169,-0.519,38,0,more corners won / fewer corners conceded
+Liverpool,2020,2.246,-1.252,33,0,more corners won / fewer corners conceded
+Liverpool,2021,1.954,-1.107,38,0,more corners won / fewer corners conceded
+Liverpool,2022,0.829,-0.882,38,0,more corners won / fewer corners conceded
+Liverpool,2023,1.354,1.403,38,2,more cards / more fouls committed
+Liverpool,2024,0.34,0.709,38,2,more cards / more fouls committed
+Liverpool,2025,0.589,-0.514,38,0,more corners won / fewer corners conceded
+Luton,2023,0.894,0.103,33,0,more corners won / fewer corners conceded
+Man City,2020,2.028,-1.311,33,0,more corners won / fewer corners conceded
+Man City,2021,1.982,-1.135,38,0,more corners won / fewer corners conceded
+Man City,2022,0.81,-1.09,38,0,more corners won / fewer corners conceded
+Man City,2023,0.16,-0.983,38,1,more corners conceded / fewer shots taken
+Man City,2024,0.334,-1.568,38,0,more corners won / fewer corners conceded
+Man City,2025,0.247,-0.214,38,0,more corners won / fewer corners conceded
+Man United,2020,-0.446,0.633,33,2,more cards / more fouls committed
+Man United,2021,-1.209,-0.217,38,1,more corners conceded / fewer shots taken
+Man United,2022,-1.087,-0.031,38,1,more corners conceded / fewer shots taken
+Man United,2023,-1.527,-0.075,38,1,more corners conceded / fewer shots taken
+Man United,2024,0.641,0.116,38,0,more corners won / fewer corners conceded
+Man United,2025,0.955,-0.297,38,0,more corners won / fewer corners conceded
+Newcastle,2020,-1.495,-0.171,33,1,more corners conceded / fewer shots taken
+Newcastle,2021,-0.063,-0.452,38,0,more corners won / fewer corners conceded
+Newcastle,2022,0.539,-0.386,38,0,more corners won / fewer corners conceded
+Newcastle,2023,-0.684,0.427,38,1,more corners conceded / fewer shots taken
+Newcastle,2024,-0.481,0.374,38,2,more cards / more fouls committed
+Newcastle,2025,0.676,-0.131,38,0,more corners won / fewer corners conceded
+Norwich,2021,0.021,-1.236,33,0,more corners won / fewer corners conceded
+Nott'm Forest,2022,-0.002,0.157,33,2,more cards / more fouls committed
+Nott'm Forest,2023,-0.509,0.235,38,2,more cards / more fouls committed
+Nott'm Forest,2024,-1.321,-0.094,38,1,more corners conceded / fewer shots taken
+Nott'm Forest,2025,0.737,-0.215,38,0,more corners won / fewer corners conceded
+Sheffield United,2020,-0.269,-0.27,33,1,more corners conceded / fewer shots taken
+Sheffield United,2023,-0.993,-0.047,38,1,more corners conceded / fewer shots taken
+Southampton,2020,-0.503,-0.017,33,1,more corners conceded / fewer shots taken
+Southampton,2021,1.261,-0.342,38,0,more corners won / fewer corners conceded
+Southampton,2022,0.741,-0.592,38,0,more corners won / fewer corners conceded
+Southampton,2024,0.676,0.725,38,0,more corners won / fewer corners conceded
+Sunderland,2025,0.352,-0.218,33,0,more corners won / fewer corners conceded
+Tottenham,2020,-1.839,0.752,33,1,more corners conceded / fewer shots taken
+Tottenham,2021,-1.161,-0.269,38,1,more corners conceded / fewer shots taken
+Tottenham,2022,-1.179,0.536,38,1,more corners conceded / fewer shots taken
+Tottenham,2023,-1.057,1.629,38,2,more cards / more fouls committed
+Tottenham,2024,0.554,1.117,38,2,more cards / more fouls committed
+Tottenham,2025,0.059,0.923,38,2,more cards / more fouls committed
+Watford,2021,0.583,-0.363,33,0,more corners won / fewer corners conceded
+West Brom,2020,-1.644,-0.603,33,1,more corners conceded / fewer shots taken
+West Ham,2020,-0.983,-0.94,33,1,more corners conceded / fewer shots taken
+West Ham,2021,-1.465,-2.231,38,1,more corners conceded / fewer shots taken
+West Ham,2022,0.565,-2.034,38,0,more corners won / fewer corners conceded
+West Ham,2023,-1.541,-0.291,38,1,more corners conceded / fewer shots taken
+West Ham,2024,-0.429,0.27,38,2,more cards / more fouls committed
+West Ham,2025,-0.292,-0.149,38,1,more corners conceded / fewer shots taken
+Wolves,2020,0.551,-0.529,33,0,more corners won / fewer corners conceded
+Wolves,2021,-0.463,-0.939,38,1,more corners conceded / fewer shots taken
+Wolves,2022,0.273,0.309,38,2,more cards / more fouls committed
+Wolves,2023,-0.984,1.546,38,2,more cards / more fouls committed
+Wolves,2024,-0.916,1.409,38,2,more cards / more fouls committed
+Wolves,2025,0.416,0.726,38,2,more cards / more fouls committed

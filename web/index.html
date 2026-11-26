@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team News Forecaster</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <svg class="chalk" aria-hidden="true" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid slice">
+      <g fill="none" stroke="currentColor" stroke-width="3">
+        <rect x="30" y="30" width="1140" height="400"/>
+        <line x1="600" y1="30" x2="600" y2="430"/>
+        <circle cx="600" cy="230" r="82"/>
+        <rect x="30" y="120" width="150" height="220"/>
+        <rect x="30" y="180" width="52" height="100"/>
+        <rect x="1020" y="120" width="150" height="220"/>
+        <rect x="1118" y="180" width="52" height="100"/>
+        <path d="M180 190 A62 62 0 0 1 180 270"/>
+        <path d="M1020 190 A62 62 0 0 0 1020 270"/>
+      </g>
+      <g fill="currentColor"><circle cx="600" cy="230" r="5"/><circle cx="130" cy="230" r="4"/><circle cx="1070" cy="230" r="4"/></g>
+    </svg>
+    <div class="hero-inner">
+      <p class="brand">Team news forecaster <span>Premier League</span></p>
+      <h1>What does the team news change?</h1>
+      <p class="lede">Pre-match forecasts that read the injury and suspension news, weigh every missing player
+        by how much he has been playing, and show what that does to each side's chances.</p>
+      <div class="kit-rail-wrap">
+        <p class="kit-rail-label" id="kitRailLabel">Pick a team</p>
+        <div class="kit-rail" id="kitRail" role="group" aria-labelledby="kitRailLabel"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="rail" aria-label="Matches">
+      <div class="tabs" role="tablist">
+        <button role="tab" id="tabPast" aria-selected="true" aria-controls="matchPanel" tabindex="0">Past matches</button>
+        <button role="tab" id="tabUpcoming" aria-selected="false" aria-controls="matchPanel" tabindex="-1">Upcoming round</button>
+      </div>
+
+      <div id="matchPanel" class="tab-panel" role="tabpanel" aria-labelledby="tabPast">
+        <div id="pastControls" class="controls">
+          <label>Season
+            <select id="season"></select>
+          </label>
+          <label>Team
+            <select id="team"><option value="">All teams</option></select>
+          </label>
+          <label class="check"><input type="checkbox" id="newsOnly"> Only matches where the news moved the forecast</label>
+        </div>
+
+        <div id="upcomingControls" class="controls" hidden>
+          <p id="upcomingStatus" class="status" role="status">Checking for a prepared round…</p>
+          <button id="refreshBtn" class="button">Fetch the latest team news</button>
+        </div>
+
+        <p id="listCount" class="count"></p>
+        <ol id="matchList" class="fixtures"></ol>
+      </div>
+    </aside>
+
+    <article id="sheet" class="sheet">
+      <p class="placeholder">Pick a match to see its forecast.</p>
+    </article>
+    <p id="announce" class="visually-hidden" role="status"></p>
+  </main>
+
+  <section class="about" id="about" aria-labelledby="aboutTitle">
+    <h2 id="aboutTitle">What the project found</h2>
+    <div id="aboutBody" class="about-body"></div>
+  </section>
+
+  <footer>
+    <p>Project by K.VISHAL, 2026. Team news from the Guardian's weekly predicted line-ups;
+      results and odds from football-data.co.uk; player minutes and positions from the Fantasy Premier League
+      archive. Kits are simple illustrations in club colours, not official designs.</p>
+  </footer>
+
+  <script src="kits.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

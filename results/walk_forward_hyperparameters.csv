@@ -1,0 +1,49 @@
+test_season,model,chosen_hyperparameter,train_matches
+2022,Logistic regression [form],0.01,694
+2022,Random forest [form],3.0,694
+2022,Gradient boosting [form],1.0,694
+2022,XGBoost [form],1.0,694
+2022,Logistic regression [form+ratings],0.01,592
+2022,Random forest [form+ratings],2.0,592
+2022,Gradient boosting [form+ratings],1.0,592
+2022,XGBoost [form+ratings],1.0,592
+2022,Logistic regression [form+ratings+style],0.003,592
+2022,Random forest [form+ratings+style],3.0,592
+2022,Gradient boosting [form+ratings+style],1.0,592
+2022,XGBoost [form+ratings+style],1.0,592
+2023,Logistic regression [form],0.01,1064
+2023,Random forest [form],3.0,1064
+2023,Gradient boosting [form],1.0,1064
+2023,XGBoost [form],1.0,1064
+2023,Logistic regression [form+ratings],0.003,962
+2023,Random forest [form+ratings],2.0,962
+2023,Gradient boosting [form+ratings],1.0,962
+2023,XGBoost [form+ratings],1.0,962
+2023,Logistic regression [form+ratings+style],0.003,962
+2023,Random forest [form+ratings+style],3.0,962
+2023,Gradient boosting [form+ratings+style],1.0,962
+2023,XGBoost [form+ratings+style],1.0,962
+2024,Logistic regression [form],0.01,1439
+2024,Random forest [form],6.0,1439
+2024,Gradient boosting [form],1.0,1439
+2024,XGBoost [form],1.0,1439
+2024,Logistic regression [form+ratings],0.003,1337
+2024,Random forest [form+ratings],4.0,1337
+2024,Gradient boosting [form+ratings],1.0,1337
+2024,XGBoost [form+ratings],1.0,1337
+2024,Logistic regression [form+ratings+style],0.003,1337
+2024,Random forest [form+ratings+style],3.0,1337
+2024,Gradient boosting [form+ratings+style],1.0,1337
+2024,XGBoost [form+ratings+style],1.0,1337
+2025,Logistic regression [form],0.01,1814
+2025,Random forest [form],3.0,1814
+2025,Gradient boosting [form],1.0,1814
+2025,XGBoost [form],1.0,1814
+2025,Logistic regression [form+ratings],0.003,1712
+2025,Random forest [form+ratings],4.0,1712
+2025,Gradient boosting [form+ratings],1.0,1712
+2025,XGBoost [form+ratings],1.0,1712
+2025,Logistic regression [form+ratings+style],0.003,1712
+2025,Random forest [form+ratings+style],3.0,1712
+2025,Gradient boosting [form+ratings+style],1.0,1712
+2025,XGBoost [form+ratings+style],1.0,1712

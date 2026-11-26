@@ -1,0 +1,9 @@
+,PC1,PC2
+shots_for,0.466,0.052
+shots_against,-0.466,0.027
+shot_accuracy,-0.274,0.032
+corners_for,0.479,0.005
+corners_against,-0.503,-0.027
+fouls_committed,0.055,0.641
+fouls_suffered,-0.044,0.419
+cards,-0.056,0.639

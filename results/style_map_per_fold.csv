@@ -1,0 +1,5 @@
+test_season,archetypes_k,silhouette,pc1_variance,pc2_variance,pc1_meaning,pc2_meaning
+2022,4,0.356,0.316,0.182,"PC1: + shots taken, + corners won","PC2: + fouls committed, + fouls suffered"
+2023,2,0.353,0.315,0.195,"PC1: + shots taken, + corners won","PC2: + fouls committed, + cards"
+2024,3,0.343,0.29,0.192,"PC1: + corners won, - corners conceded","PC2: + fouls committed, + cards"
+2025,3,0.343,0.282,0.193,"PC1: - corners conceded, + corners won","PC2: + cards, + fouls committed"
